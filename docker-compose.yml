@@ -1,0 +1,11 @@
+
+services:
+  # PHPとApacheを動かすサービス
+  web:
+    build: .
+    ports:
+      - "8000:80"
+    volumes:
+      - ./:/var/www/html/
+    user: "www-data"  
+    container_name: my-php-app

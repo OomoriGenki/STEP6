@@ -60,7 +60,7 @@
 
     //メール送信設定
     $admin_email = 'gengengenki4649@gmail.com '; //管理者のメールアドレス
-    $from_email = '$email'; //フォームで入力されたメールアドレス
+    $from_email = $email; //フォームで入力されたメールアドレス
     $to = $admin_email; //送信先(管理者のメールアドレス)
 
     //メールの件名
